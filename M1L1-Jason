@@ -1,0 +1,35 @@
+# Kamus meme
+meme_dict = {
+    "LOL": "Tanggapan terhadap sesuatu yang lucu",
+    "CRINGE": "Sesuatu yang aneh atau memalukan",
+    "ROFL": "Tanggapan terhadap lelucon",
+    "SHEESH": "Sedikit ketidaksetujuan",
+    "CREEPY": "Menakutkan atau tidak menyenangkan",
+    "AGGRO": "Untuk menjadi agresif atau marah"
+}
+
+# Salam dan instruksi
+print("Selamat datang di Aplikasi Kamus Gaul!")
+print("Ketik 5 kata yang tidak kamu mengerti (pisahkan dengan spasi atau Enter).")
+print("Gunakan huruf kapital semua!\n")
+
+# Ambil semua input sekaligus dari kolom 'Input Data' Kodland
+user_input = input("Masukkan 5 kata: ")
+
+# Pisahkan menjadi list kata
+words = user_input.strip().upper().split()
+
+# Batasi hanya 5 kata pertama (kalau pengguna ketik lebih)
+words = words[:5]
+
+# Proses setiap kata
+i = 1
+for word in words:
+    if word in meme_dict:
+        print(str(i) + ". Arti dari " + word + ": " + meme_dict[word])
+    else:
+        print(str(i) + ". Maaf, kata '" + word + "' tidak ada di kamus kami.")
+    i = i + 1
+
+print("\nTerima kasih sudah menggunakan Kamus Gaul!")
+
